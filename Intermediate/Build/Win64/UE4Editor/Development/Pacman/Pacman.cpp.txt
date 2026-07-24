@@ -1,0 +1,2 @@
+D:\DOCUMENTOS\Unreal Projects\Pacman 4.27\Intermediate\Build\Win64\UE4Editor\Development\Pacman\Definitions.Pacman.h
+D:\DOCUMENTOS\Unreal Projects\Pacman 4.27\Source\Pacman\Pacman.h

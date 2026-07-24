@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "Pacman",
+			"Path": "D:\\DOCUMENTOS\\Unreal Projects\\Pacman 4.27\\Source\\Pacman.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "PacmanEditor",
+			"Path": "D:\\DOCUMENTOS\\Unreal Projects\\Pacman 4.27\\Source\\PacmanEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

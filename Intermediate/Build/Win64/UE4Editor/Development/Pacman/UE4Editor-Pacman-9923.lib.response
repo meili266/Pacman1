@@ -1,0 +1,29 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UE4Editor-Pacman-9923.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"D:\DOCUMENTOS\Unreal Projects\Pacman 4.27\Intermediate\Build\Win64\PacmanEditor\Development\Engine\SharedPCH.Engine.ShadowErrors.h.obj"
+"D:\DOCUMENTOS\Unreal Projects\Pacman 4.27\Intermediate\Build\Win64\UE4Editor\Development\Pacman\Pacman.cpp.obj"
+"D:\DOCUMENTOS\Unreal Projects\Pacman 4.27\Intermediate\Build\Win64\UE4Editor\Development\Pacman\pacmanfantasma.cpp.obj"
+"D:\DOCUMENTOS\Unreal Projects\Pacman 4.27\Intermediate\Build\Win64\UE4Editor\Development\Pacman\PacmanGameMode.cpp.obj"
+"D:\DOCUMENTOS\Unreal Projects\Pacman 4.27\Intermediate\Build\Win64\UE4Editor\Development\Pacman\pacmanobstaculo.cpp.obj"
+"D:\DOCUMENTOS\Unreal Projects\Pacman 4.27\Intermediate\Build\Win64\UE4Editor\Development\Pacman\PacmanPawn.cpp.obj"
+"D:\DOCUMENTOS\Unreal Projects\Pacman 4.27\Intermediate\Build\Win64\UE4Editor\Development\Pacman\PacmanProjectile.cpp.obj"
+"D:\DOCUMENTOS\Unreal Projects\Pacman 4.27\Intermediate\Build\Win64\UE4Editor\Development\Pacman\pacmanpuntos.cpp.obj"
+"D:\DOCUMENTOS\Unreal Projects\Pacman 4.27\Intermediate\Build\Win64\UE4Editor\Development\Pacman\pacmansuperp.cpp.obj"
+"D:\DOCUMENTOS\Unreal Projects\Pacman 4.27\Intermediate\Build\Win64\UE4Editor\Development\Pacman\pacmansuperpuntos.cpp.obj"
+"D:\DOCUMENTOS\Unreal Projects\Pacman 4.27\Intermediate\Build\Win64\UE4Editor\Development\Pacman\Pacman.init.gen.cpp.obj"
+"D:\DOCUMENTOS\Unreal Projects\Pacman 4.27\Intermediate\Build\Win64\UE4Editor\Development\Pacman\pacmanfantasma.gen.cpp.obj"
+"D:\DOCUMENTOS\Unreal Projects\Pacman 4.27\Intermediate\Build\Win64\UE4Editor\Development\Pacman\PacmanGameMode.gen.cpp.obj"
+"D:\DOCUMENTOS\Unreal Projects\Pacman 4.27\Intermediate\Build\Win64\UE4Editor\Development\Pacman\pacmanobstaculo.gen.cpp.obj"
+"D:\DOCUMENTOS\Unreal Projects\Pacman 4.27\Intermediate\Build\Win64\UE4Editor\Development\Pacman\PacmanPawn.gen.cpp.obj"
+"D:\DOCUMENTOS\Unreal Projects\Pacman 4.27\Intermediate\Build\Win64\UE4Editor\Development\Pacman\PacmanProjectile.gen.cpp.obj"
+"D:\DOCUMENTOS\Unreal Projects\Pacman 4.27\Intermediate\Build\Win64\UE4Editor\Development\Pacman\pacmanpuntos.gen.cpp.obj"
+"D:\DOCUMENTOS\Unreal Projects\Pacman 4.27\Intermediate\Build\Win64\UE4Editor\Development\Pacman\pacmansuperp.gen.cpp.obj"
+"D:\DOCUMENTOS\Unreal Projects\Pacman 4.27\Intermediate\Build\Win64\UE4Editor\Development\Pacman\pacmansuperpuntos.gen.cpp.obj"
+"D:\DOCUMENTOS\Unreal Projects\Pacman 4.27\Intermediate\Build\Win64\UE4Editor\Development\Pacman\Default.rc2.res"
+/OUT:"D:\DOCUMENTOS\Unreal Projects\Pacman 4.27\Intermediate\Build\Win64\UE4Editor\Development\Pacman\UE4Editor-Pacman-9923.lib"

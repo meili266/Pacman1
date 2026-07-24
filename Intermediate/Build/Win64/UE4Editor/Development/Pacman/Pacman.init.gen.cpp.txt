@@ -1,0 +1,3 @@
+D:\DOCUMENTOS\Unreal Projects\Pacman 4.27\Intermediate\Build\Win64\UE4Editor\Development\Pacman\Definitions.Pacman.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\CoreUObject\Public\UObject/GeneratedCppIncludes.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\CoreUObject\Public\UObject/MetaData.h

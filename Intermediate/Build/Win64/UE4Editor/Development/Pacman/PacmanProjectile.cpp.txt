@@ -1,0 +1,7 @@
+D:\DOCUMENTOS\Unreal Projects\Pacman 4.27\Intermediate\Build\Win64\UE4Editor\Development\Pacman\Definitions.Pacman.h
+D:\DOCUMENTOS\Unreal Projects\Pacman 4.27\Source\Pacman\PacmanProjectile.h
+D:\DOCUMENTOS\Unreal Projects\Pacman 4.27\Intermediate\Build\Win64\UE4Editor\Inc\Pacman\PacmanProjectile.generated.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\GameFramework/ProjectileMovementComponent.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\GameFramework/MovementComponent.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\MovementComponent.generated.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\ProjectileMovementComponent.generated.h

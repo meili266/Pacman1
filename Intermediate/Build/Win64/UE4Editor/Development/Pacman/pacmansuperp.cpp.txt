@@ -1,0 +1,11 @@
+D:\DOCUMENTOS\Unreal Projects\Pacman 4.27\Intermediate\Build\Win64\UE4Editor\Development\Pacman\Definitions.Pacman.h
+D:\DOCUMENTOS\Unreal Projects\Pacman 4.27\Source\Pacman\pacmansuperp.h
+D:\DOCUMENTOS\Unreal Projects\Pacman 4.27\Source\Pacman\pacmanpuntos.h
+D:\DOCUMENTOS\Unreal Projects\Pacman 4.27\Intermediate\Build\Win64\UE4Editor\Inc\Pacman\pacmanpuntos.generated.h
+D:\DOCUMENTOS\Unreal Projects\Pacman 4.27\Intermediate\Build\Win64\UE4Editor\Inc\Pacman\pacmansuperp.generated.h
+D:\DOCUMENTOS\Unreal Projects\Pacman 4.27\Source\Pacman\PacmanGameMode.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\GameFramework/GameModeBase.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\Engine/ServerStatReplicator.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\ServerStatReplicator.generated.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\GameModeBase.generated.h
+D:\DOCUMENTOS\Unreal Projects\Pacman 4.27\Intermediate\Build\Win64\UE4Editor\Inc\Pacman\PacmanGameMode.generated.h

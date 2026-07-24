@@ -1,0 +1,8 @@
+{
+	"SourceFiles": [
+		"D:\\DOCUMENTOS\\Unreal Projects\\Pacman 4.27\\Source\\Pacman\\Pacman.Build.cs",
+		"D:\\DOCUMENTOS\\Unreal Projects\\Pacman 4.27\\Source\\Pacman.Target.cs",
+		"D:\\DOCUMENTOS\\Unreal Projects\\Pacman 4.27\\Source\\PacmanEditor.Target.cs"
+	],
+	"EngineVersion": "4.27.2"
+}
